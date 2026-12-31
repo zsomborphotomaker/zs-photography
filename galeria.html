@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZS Photography | Galéria</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">ZS <span>Photography</span></a>
+  <nav class="main-nav">
+    <a href="index.html" data-i18n="home">Főoldal</a>
+    <a class="active" href="galeria.html" data-i18n="gallery">Galéria</a>
+    <a href="rolam.html" data-i18n="about">Rólam</a>
+    <a href="contact.html" data-i18n="contact">Kapcsolat</a>
+  </nav>
+  <select id="language" class="language-select" aria-label="Language">
+    <option value="hu">Magyar</option><option value="ro">Română</option><option value="en">English</option>
+  </select>
+</header>
+
+<main class="section page-section">
+  <p class="eyebrow" data-i18n="galleryEyebrow">A kedvenc pillanataim</p>
+  <h1 class="page-title" data-i18n="galleryTitle">Fotógaléria</h1>
+  <p class="page-lead" data-i18n="galleryLead">Válogatás a saját fényképeimből.</p>
+  <div class="gallery">
+    <img src="images/photo1.jpg" alt="Fotó 1" data-caption="Fotó 1">
+    <img src="images/photo2.jpg" alt="Fotó 2" data-caption="Fotó 2">
+    <img src="images/photo3.jpg" alt="Fotó 3" data-caption="Fotó 3">
+    <img src="images/photo4.jpg" alt="Fotó 4" data-caption="Fotó 4">
+    <img src="images/photo5.jpg" alt="Fotó 5" data-caption="Fotó 5">
+    <img src="images/photo6.jpg" alt="Fotó 6" data-caption="Fotó 6">
+    <img src="images/photo7.jpg" alt="Fotó 7" data-caption="Fotó 7">
+    <img src="images/photo8.jpg" alt="Fotó 8" data-caption="Fotó 8">
+  </div>
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="close" aria-label="Close">×</button>
+  <button class="lightbox-arrow prev" id="prev" aria-label="Previous photo">‹</button>
+  <figure><img id="bigImage" src="" alt=""><figcaption id="caption"></figcaption></figure>
+  <button class="lightbox-arrow next" id="next" aria-label="Next photo">›</button>
+</div>
+
+<footer class="site-footer"><p>© 2026 ZS Photography</p><p data-i18n="footerLine">Minden fotó saját készítésű.</p></footer>
+<script src="js/language.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>
